@@ -1,0 +1,44 @@
+# ---- Secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+secrets.h
+config.h
+!config.example.h
+*.pem
+*.key
+*.token
+credentials.json
+
+# ---- Python ----
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ---- Node / Vercel ----
+node_modules/
+.vercel/
+
+# ---- Arduino / ESP32 build output ----
+build/
+*.elf
+*.bin
+*.map
+
+# ---- Editor / OS ----
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs ----
+*.log
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+.venv/
+venv/

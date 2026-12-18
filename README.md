@@ -5,14 +5,6 @@ AI-based predictive maintenance system using ESP32, sensor fusion, TinyML and CA
 **TinyML-Based Predictive Maintenance System Using ESP32, Sensor Fusion and CAN Communication**
 B.Tech Final Year Project, Department of Electronics and Telecommunication Engineering, Assam Engineering College, Guwahati.
 
-## Team
-- Deepjyoti Dutta
-- Dipjyoti Bhuyan
-- Jahnu Patowary
-- Pragyanbrat Kalita
-- Princhi Kashyap
-
-**Guides:** Niranjan Jyoti Borah, Swapna Bharali (Assistant Professors, Dept. of ETE)
 
 ## Overview
 Two ESP32 nodes monitor the health of a 12V DC motor using vibration (ADXL345) and acoustic (INMP441) sensing. A TinyML decision tree classifies the motor state on-device. Motor protection is **autonomous** and does not depend on internet connectivity.
